@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Descubra seu Estilo</title>
+
+    <link rel="stylesheet" href="quiz.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+    <section class="quiz-page">
+
+        <!-- LADO ESQUERDO -->
+
+        <div class="quiz-content">
+
+             <!-- BOTÃO VOLTAR -->
+
+    <div class="back-container">
+
+        <a href="index.html" class="back-btn">
+    Voltar
+</a>
+
+    </div>
+
+    <!-- TÍTULO -->
+
+    <div class="quiz-header">
+
+        <h1>Descubra seu estilo</h1>
+
+        <p>
+            Responda algumas perguntas para descobrir qual estilo
+            combina mais com sua personalidade e receba
+            inspirações personalizadas.
+        </p>
+            </div>
+
+            <div class="quiz-card">
+
+                <span class="question-counter">
+                    Questão 1 de 2
+                </span>
+
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+
+                <h2>
+                    O que você quer transmitir ao chegar em um lugar?
+                </h2>
+
+                <div class="answers">
+
+                    <button class="answer">
+
+                        <div class="icon">🍃</div>
+
+                        <span>
+                            Praticidade e leveza
+                        </span>
+
+                    <button class="answer" data-style="casual">
+    <div class="icon">🍃</div>
+    <span>Praticidade e leveza</span>
+</button>
+
+<button class="answer" data-style="elegante">
+    <div class="icon">👑</div>
+    <span>Autoridade e elegância</span>
+</button>
+
+<button class="answer" data-style="romantico">
+    <div class="icon">♡</div>
+    <span>Doçura e delicadeza</span>
+</button>
+
+<button class="answer" data-style="criativo">
+    <div class="icon">✦</div>
+    <span>Criatividade e impacto</span>
+</button>
+                    <button class="answer">
+
+                        <div class="icon">✦</div>
+
+                        <span>
+                            Criatividade e impacto
+                        </span>
+
+                    </button>
+
+                </div>
+
+<a href="2quiz.html" class="next-btn">
+    Próxima
+</a>
+
+</div>
+ <!-- RESULTADO -->
+
+<div class="result-card">
+
+    <img src="elegante.jpg" alt="Estilo Elegante">
+
+    <span class="result-subtitle">
+        ✨ Seu estilo predominante é
+    </span>
+
+    <h2 class="result-title">
+        ELEGANTE
+    </h2>
+
+    <p class="result-text">
+
+        Você transmite sofisticação,
+        confiança e refinamento.
+
+        Seu estilo valoriza peças clássicas,
+        cortes impecáveis e elegância atemporal.
+
+    </p>
+
+    <a href="inspiracoes.html" class="result-btn">
+        Ver inspirações →
+    </a>
+
+</div>
+
+</div> <!-- fecha quiz-content -->
+
+<!-- LADO DIREITO -->
+
+<div class="quiz-image">
+
+    <img src="minha qui.jpg" alt="Modelo elegante">
+
+</div>
+
+</section>
+
+<script>
+
+const answers = document.querySelectorAll(".answer");
+
+answers.forEach(answer => {
+
+    answer.addEventListener("click", () => {
+
+        answers.forEach(btn =>
+            btn.classList.remove("selected")
+        );
+
+        answer.classList.add("selected");
+
+    });
+
+});
+
+</script>
+</body>
+</html>
